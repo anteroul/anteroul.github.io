@@ -71,6 +71,51 @@ blockquote {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
+.card-column {
+    flex: 1 1 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 1%;
+    min-width: 300px;
+}
+
+.card-row .card-column .card {
+    flex: 0 0 auto;
+    margin: 0;
+    min-width: 0;
+    height: auto;
+}
+
+/* Compact card that fills the space left below Contact & Links */
+.card-row .card-column .support-card {
+    flex: 1 1 auto;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0.5em 0;
+}
+
+.support-card h2 {
+    margin: 0 2% 0.4em;
+}
+
+/* Inset and shrink the injected Buy Me a Coffee button */
+.support-card .bmc-btn-container {
+    margin: 0 2%;
+}
+
+.support-card .bmc-btn {
+    min-width: 0;
+    height: 40px;
+    padding: 0 14px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.support-card .bmc-btn svg {
+    height: 22px !important;
+}
+
 .card-row .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 16px rgba(255, 255, 255, 0.3);
@@ -83,8 +128,13 @@ blockquote {
         align-items: center;
     }
 
-    .card-row .card {
+    .card-row .card,
+    .card-column {
         width: 90%;
+    }
+
+    .card-row .card-column .card {
+        width: auto;
     }
 }
 
