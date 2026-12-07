@@ -8,25 +8,36 @@
   <meta name="description"
     content="Portfolio of Uljas Antero Lindell — game developer and graphics programmer specialising in C/C++, game engine architecture, and real-time graphics with Vulkan, DirectX, OpenGL, and WebGPU." />
   <meta name="author" content="Uljas Antero Lindell" />
-  <meta name="theme-color" content="#000080" />
+  <meta name="theme-color" content="#0a0f1e" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)" />
+  <meta name="color-scheme" content="dark light" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Uljas Antero Lindell | Everything Close to the Hardware and Above" />
   <meta property="og:description"
     content="Game developer and graphics programmer specialising in low-level programming, engine architecture, and real-time graphics." />
   <meta property="og:image" content="./images/banner.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" type="image/x-icon" href="./favicon.ico" />
 </head>
 
 <body>
   <div class="container">
-    <!-- Profile Card -->
-    <header class="card">
-      <div class="profile">
-        <h1>Uljas Antero Lindell | Everything Close to the Hardware and Above</h1>
-        <img src="./images/profile.jpg" alt="Portrait of Uljas Antero Lindell" class="profile-pic" />
-        <img src="./images/banner.png" alt="" class="banner" />
-        <p>Game Developer | Graphics Programmer | Systems Programmer</p>
+    <!-- Hero -->
+    <header class="hero">
+      <img src="./images/banner.png" alt="" class="banner" />
+      <div class="hero-body">
+        <img src="./images/profile.jpg" alt="Portrait of Uljas Antero Lindell" class="profile-pic" width="800"
+          height="800" />
+        <div class="hero-text">
+          <p class="eyebrow">// everything close to the hardware and above</p>
+          <h1>Uljas Antero Lindell</h1>
+          <p class="roles">Game Developer <span aria-hidden="true">·</span> Graphics Programmer
+            <span aria-hidden="true">·</span> Systems Programmer</p>
+        </div>
       </div>
     </header>
 
@@ -62,38 +73,75 @@
       </section>
 
       <!-- Skills beside Contact & Support -->
-      <div class="card-row">
+      <div class="grid">
         <section class="card" aria-labelledby="skills-heading">
           <h2 id="skills-heading">Skills</h2>
-          <ul class="skills-list">
-            <li><strong>Languages:</strong> C, C++, C#, Go, Python</li>
-            <li><strong>Graphics &amp; Multimedia:</strong> Vulkan, DirectX, OpenGL, WebGPU, WebGL, SDL, Raylib</li>
-            <li><strong>Game Development:</strong> Custom engine architecture, Unity, Godot, game design</li>
-            <li><strong>Software Design:</strong> Data-oriented and object-oriented design, networking,
-              hardware-level programming</li>
-            <li><strong>Platforms:</strong> GNU/Linux, Windows, macOS, FreeBSD, OpenBSD</li>
-            <li><strong>Frameworks &amp; Cloud:</strong> .NET, AWS, Azure</li>
-            <li><strong>Professional:</strong> Problem solving, troubleshooting, clear communication, teamwork and
-              leadership</li>
-          </ul>
+          <dl class="skills">
+            <div>
+              <dt>Languages</dt>
+              <dd><ul class="tags"><li>C</li><li>C++</li><li>C#</li><li>Go</li><li>Python</li></ul></dd>
+            </div>
+            <div>
+              <dt>Graphics &amp; Multimedia</dt>
+              <dd><ul class="tags"><li>Vulkan</li><li>DirectX</li><li>OpenGL</li><li>WebGPU</li><li>WebGL</li><li>SDL</li><li>Raylib</li></ul></dd>
+            </div>
+            <div>
+              <dt>Game Development</dt>
+              <dd><ul class="tags"><li>Custom engine architecture</li><li>Unity</li><li>Godot</li><li>Game design</li></ul></dd>
+            </div>
+            <div>
+              <dt>Software Design</dt>
+              <dd><ul class="tags"><li>Data-oriented design</li><li>Object-oriented design</li><li>Networking</li><li>Hardware-level programming</li></ul></dd>
+            </div>
+            <div>
+              <dt>Platforms</dt>
+              <dd><ul class="tags"><li>GNU/Linux</li><li>Windows</li><li>macOS</li><li>FreeBSD</li><li>OpenBSD</li></ul></dd>
+            </div>
+            <div>
+              <dt>Frameworks &amp; Cloud</dt>
+              <dd><ul class="tags"><li>.NET</li><li>AWS</li><li>Azure</li></ul></dd>
+            </div>
+            <div>
+              <dt>Professional</dt>
+              <dd><ul class="tags"><li>Problem solving</li><li>Troubleshooting</li><li>Clear communication</li><li>Teamwork</li><li>Leadership</li></ul></dd>
+            </div>
+          </dl>
         </section>
 
-        <div class="card-column">
+        <div class="stack">
           <section class="card" aria-labelledby="contact-heading">
             <h2 id="contact-heading">Contact &amp; Links</h2>
-            <ul class="contact-list">
-              <li>Email: <a href="mailto:valiant.lindenvalley@proton.me">valiant.lindenvalley@proton.me</a></li>
-              <li>Codeberg: <a href="https://codeberg.org/anteroul" target="_blank"
-                  rel="noopener noreferrer">anteroul</a></li>
-              <li>GitHub: <a href="https://github.com/anteroul" target="_blank" rel="noopener noreferrer">anteroul</a>
+            <ul class="links">
+              <li>
+                <a href="mailto:valiant.lindenvalley@proton.me">
+                  <span class="link-label">Email</span>
+                  <span class="link-value">valiant.lindenvalley@proton.me</span>
+                </a>
               </li>
-              <li>LinkedIn: <a href="https://linkedin.com/in/uljas-lindell" target="_blank"
-                  rel="noopener noreferrer">Uljas Antero Lindell</a></li>
+              <li>
+                <a href="https://codeberg.org/anteroul" target="_blank" rel="noopener noreferrer">
+                  <span class="link-label">Codeberg</span>
+                  <span class="link-value">anteroul</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/anteroul" target="_blank" rel="noopener noreferrer">
+                  <span class="link-label">GitHub</span>
+                  <span class="link-value">anteroul</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/uljas-lindell" target="_blank" rel="noopener noreferrer">
+                  <span class="link-label">LinkedIn</span>
+                  <span class="link-value">Uljas Antero Lindell</span>
+                </a>
+              </li>
             </ul>
           </section>
 
           <section class="card support-card" aria-labelledby="support-heading">
             <h2 id="support-heading">Support Me!</h2>
+            <p>Enjoy my work? A coffee keeps the compiler running.</p>
             <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="anteroul" data-color="#FFDD00" data-emoji=""  data-font="Bree" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#000000" data-coffee-color="#ffffff" ></script>
           </section>
         </div>
